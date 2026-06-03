@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Espada Bot — AI-Powered Task Manager for Telegram</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Espada Bot</div>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#demo">Demo</a></li>
+    <li><a href="#tech">Tech Stack</a></li>
+    <li><a href="#team">Team</a></li>
+  </ul>
+  <a href="https://t.me/EspDeadLine_bot" class="btn-primary" style="padding:0.6rem 1.3rem;font-size:0.85rem;">Try the Bot →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-badge">AI-Powered · Built on Groq + Llama 3.3</div>
+  <h1>
+    <span class="line1">Stop forgetting.</span>
+    <span class="line2">Start doing.</span>
+  </h1>
+  <p class="hero-sub">
+    <strong>Espada Bot</strong> is a Telegram task manager with a built-in AI assistant. Add tasks, set deadlines, get reminded — and when you're stuck, just ask the AI.
+  </p>
+  <div class="hero-cta">
+    <a href="https://t.me/EspDeadLine_bot" class="btn-primary">Open in Telegram</a>
+    <a href="#features" class="btn-secondary">See Features</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- FEATURES -->
+<section class="features-bg" id="features">
+  <div class="container">
+    <span class="section-label reveal">What it does</span>
+    <h2 class="section-title reveal">Everything your tasks need.</h2>
+    <p class="section-desc reveal">From adding a task to getting AI-powered advice on your workload — Espada Bot handles it all inside Telegram.</p>
+
+    <div class="features-grid reveal">
+      <div class="feature-card">
+        <div class="feature-icon">➕</div>
+        <div class="feature-title">Add Tasks</div>
+        <div class="feature-desc">Create tasks with a title and optional deadline using a simple two-step conversation. No forms, no apps — just chat.</div>
+        <span class="feature-cmd">/add</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📋</div>
+        <div class="feature-title">View Task List</div>
+        <div class="feature-desc">See all your active and completed tasks in one clean message. Active tasks show deadlines at a glance.</div>
+        <span class="feature-cmd">/tasks</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✅</div>
+        <div class="feature-title">Mark as Done</div>
+        <div class="feature-desc">Complete a task by sending its number. The bot celebrates with you every time — because finishing things matters.</div>
+        <span class="feature-cmd">/done</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⏰</div>
+        <div class="feature-title">Deadline Reminders</div>
+        <div class="feature-desc">The bot automatically checks deadlines every hour and sends a personal reminder when less than 24 hours remain.</div>
+        <span class="feature-cmd">Auto</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤖</div>
+        <div class="feature-title">AI Assistant</div>
+        <div class="feature-desc">Enter AI mode and get personalized advice. The assistant sees your current tasks and helps you prioritize, plan, and stay motivated.</div>
+        <span class="feature-cmd">/ai</span>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">😴</div>
+        <div class="feature-title">Procrastination Support</div>
+        <div class="feature-desc">Type "tired" or "lazy" and the bot responds with honest, warm encouragement. It won't judge you — it'll push you forward.</div>
+        <span class="feature-cmd">Natural language</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section class="demo-section" id="demo">
+  <div class="container">
+    <span class="section-label reveal">Demo</span>
+    <h2 class="section-title reveal">See it in action.</h2>
+    <p class="section-desc reveal">Watch the bot handle a full workflow — adding a task, checking the list, and getting an AI response — live in Telegram.</p>
+
+    <div class="video-wrapper reveal">
+      <div class="video-placeholder" id="videoPlaceholder">
+        <button class="play-btn" onclick="loadVideo()">▶</button>
+        <p class="video-note">
+          <strong>Screencast Demo</strong><br>
+          Click to watch the bot live in Telegram.<br>
+          <span style="font-size:0.8rem;opacity:0.6;">видио</span>
+        </p>
+      </div>
+      <iframe
+        id="videoFrame"
+        class="video-frame"
+        src=""
+        title="Espada Bot Demo"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- TECH STACK -->
+<section class="tech-section" id="tech">
+  <div class="container">
+    <span class="section-label reveal">Technical</span>
+    <h2 class="section-title reveal">How it's built.</h2>
+    <p class="section-desc reveal">A lightweight, production-ready stack chosen for speed, simplicity, and zero infrastructure cost.</p>
+
+    <div class="tech-grid reveal">
+      <div class="tech-card">
+        <div class="tech-card-header">
+          <span class="tech-icon">🐍</span>
+          <div>
+            <div class="tech-name">Python 3.11</div>
+            <div class="tech-type">Language</div>
+          </div>
+        </div>
+        <div class="tech-desc">Chosen for its readable syntax and rich ecosystem. Python 3.11 offers meaningful performance gains over older versions and full async support.</div>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-card-header">
+          <span class="tech-icon">✈️</span>
+          <div>
+            <div class="tech-name">aiogram 3.7</div>
+            <div class="tech-type">Telegram Framework</div>
+          </div>
+        </div>
+        <div class="tech-desc">The most modern async Telegram bot framework for Python. Uses FSM (Finite State Machine) for multi-step dialogs like task creation, making conversation flows clean and predictable.</div>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-card-header">
+          <span class="tech-icon">⚡</span>
+          <div>
+            <div class="tech-name">Groq API</div>
+            <div class="tech-type">AI Inference</div>
+          </div>
+        </div>
+        <div class="tech-desc">Groq provides ultra-fast LLM inference — responses arrive in under a second, making the AI feel instant rather than slow. Free tier is sufficient for a personal bot.</div>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-card-header">
+          <span class="tech-icon">🦙</span>
+          <div>
+            <div class="tech-name">Llama 3.3 70B</div>
+            <div class="tech-type">AI Model</div>
+          </div>
+        </div>
+        <div class="tech-desc">Meta's open-weight model at 70B parameters. Strong reasoning and instruction-following at a fraction of the cost of proprietary models. Handles Russian and English equally well.</div>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-card-header">
+          <span class="tech-icon">📄</span>
+          <div>
+            <div class="tech-name">JSON Storage</div>
+            <div class="tech-type">Database</div>
+          </div>
+        </div>
+        <div class="tech-desc">Tasks are stored in a local <code style="color:var(--accent2)">tasks.json</code> file. No database server needed. Simple, transparent, and easy to inspect — ideal for a personal productivity tool.</div>
+      </div>
+
+      <div class="tech-card">
+        <div class="tech-card-header">
+          <span class="tech-icon">🕐</span>
+          <div>
+            <div class="tech-name">APScheduler</div>
+            <div class="tech-type">Task Scheduler</div>
+          </div>
+        </div>
+        <div class="tech-desc">Runs an async background job every hour to scan all user deadlines. When a task is within 24 hours, it sends a personal Telegram message — no user action required.</div>
+      </div>
+    </div>
+
+    <!-- Prompt Engineering -->
+    <div class="prompt-block reveal">
+      <h3>🧠 Prompt Engineering Choices</h3>
+      <p>The AI assistant's behavior is shaped by a carefully crafted system prompt injected at the start of every API call. Three key decisions define it:</p>
+
+      <p><strong style="color:var(--text)">1. Task context injection.</strong> Every request to the model includes the user's current task list — active and completed. This means the AI gives advice grounded in the user's real situation, not generic productivity tips.</p>
+
+      <p><strong style="color:var(--text)">2. Language mirroring.</strong> The prompt instructs the model to respond in whatever language the user writes in. Russian prompt → Russian reply. English prompt → English reply. No configuration needed.</p>
+
+      <p><strong style="color:var(--text)">3. Conversation memory.</strong> The last 10 messages are stored per user and sent as history on every request. This gives the AI short-term memory within a session, making conversations feel natural rather than stateless.</p>
+
+      <div class="code-block">
+<span class="cm"># System prompt sent to Llama 3.3 on every /ai message</span>
+<span class="kw">system_prompt</span> = <span class="str">f"""You are a friendly AI assistant in a Telegram task manager bot.
+Help the user with tasks, motivate them, and give productivity advice.
+Reply briefly and use emojis. Match the user's language.
+
+Current tasks:
+{tasks_text}"""</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="team-section" id="team">
+  <div class="container">
+    <span class="section-label reveal">Team</span>
+    <h2 class="section-title reveal">Built by two people.</h2>
+    <p class="section-desc reveal">Espada Bot was designed and developed as a student project focused on practical AI integration.</p>
+
+    <div class="team-grid reveal">
+      <div class="team-card">
+        <div class="team-avatar">⚔️</div>
+        <div class="team-name">Farhad</div>
+        <div class="team-role">Core Bot · Commands · Storage</div>
+      </div>
+      <div class="team-card">
+        <div class="team-avatar">🤖</div>
+        <div class="team-name">Azim</div>
+        <div class="team-role">AI Integration · Scheduler · Deploy</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Espada Bot</div>
+  <div>Built with Python · aiogram · Groq · Llama 3.3</div>
+  <a href="https://t.me/EspDeadLine_bot" style="color:var(--accent);text-decoration:none;">@EspDeadLine_bot →</a>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Video loader
+  function loadVideo() {
+    const placeholder = document.getElementById('videoPlaceholder');
+    const frame = document.getElementById('videoFrame');
+    // Google Drive embed URL (preview, not view)
+    const videoUrl = 'https://drive.google.com/file/d/1015qkCPMdnEif_Gzw_k9luOG-_Vtp-_y/preview';
+    frame.src = videoUrl;
+    placeholder.style.display = 'none';
+    frame.style.display = 'block';
+  }
+</script>
+</body>
+</html>
